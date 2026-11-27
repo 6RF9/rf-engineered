@@ -1,0 +1,23 @@
+.hero { display: grid; grid-template-columns: auto 1fr; gap: clamp(24px, 5vw, 80px); align-items: center; padding-bottom: 48px; border-bottom: 1px solid var(--rule-strong); }
+.construct { width: min(360px, 80vw); color: var(--fg); }
+.construct svg { width: 100%; height: auto; }
+.notes p { color: var(--fg-2); max-width: 58ch; }
+.sizes { display: flex; gap: 28px; align-items: flex-end; margin-top: 20px; }
+.sizes span { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.sizes i { font-style: normal; font-family: var(--font-mono); font-size: 10.5px; color: var(--graphite); }
+.h { margin: 48px 0 18px; font-family: var(--font-mono); font-weight: 400; font-size: 12px; letter-spacing: .07em; text-transform: uppercase; color: var(--graphite); }
+.colours { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+.colours li { display: flex; flex-direction: column; gap: 6px; }
+.colours span { height: 96px; border: 1px solid var(--rule-strong); }
+.colours b { font-weight: 600; font-size: 14px; }
+.colours code { font-family: var(--font-mono); font-size: 12px; color: var(--graphite); }
+.type { border-top: 1px solid var(--rule-strong); padding-top: 14px; }
+.typeA { margin: 0; font-weight: 820; font-variation-settings: "wdth" 125; font-size: clamp(40px, 6vw, 88px); line-height: 1; letter-spacing: -0.04em; text-transform: uppercase; }
+.typeA span { font-family: var(--font-mono); font-weight: 400; font-size: 13px; letter-spacing: .04em; color: var(--graphite); text-transform: none; margin-left: 12px; }
+.typeM { font-family: var(--font-mono); font-size: 20px; margin: 10px 0; }
+.assets { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.assets a { display: flex; flex-direction: column; gap: 6px; padding: 12px; border: 1px solid var(--rule-strong); text-decoration: none; height: 100%; }
+.assets a:hover { border-color: var(--signal); }
+.thumb { display: grid; place-items: center; height: 130px; background: repeating-conic-gradient(#1a1e24 0 25%, #12151a 0 50%) 0 0 / 16px 16px; }
+.thumb img { max-height: 110px; max-width: 92%; object-fit: contain; }
+@media (max-width: 900px) { .hero { grid-template-columns: 1fr; } .colours { grid-template-columns: repeat(3, 1fr); } .assets { grid-template-columns: 1fr 1fr; } }

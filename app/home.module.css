@@ -1,0 +1,10 @@
+.work { padding: clamp(40px, 7vw, 100px) 0; }
+.workHead { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: end; margin-bottom: clamp(28px, 4vw, 56px); }
+.workTitle { margin: 0; font-weight: 800; font-variation-settings: "wdth" 108; font-size: clamp(44px, 6vw, 92px); letter-spacing: -0.04em; line-height: .95; }
+.workLead { margin: 0; font-size: 17px; line-height: 1.55; color: var(--graphite); max-width: 46ch; justify-self: end; }
+.thanks { padding: clamp(80px, 14vw, 200px) 0 clamp(60px, 8vw, 120px); text-align: center; }
+.thanksTitle { margin: 0 auto; font-weight: 340; font-variation-settings: "wdth" 100; font-size: clamp(34px, 5vw, 72px); line-height: 1.05; letter-spacing: -0.035em; color: var(--graphite); max-width: 18ch; }
+.thanksTitle span { color: var(--fg); font-weight: 780; font-variation-settings: "wdth" 108; }
+.thanksSub { margin: 26px auto 0; max-width: 46ch; font-size: 18px; line-height: 1.55; color: var(--fg-2); }
+.thanksCtas { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+@media (max-width: 760px) { .workHead { grid-template-columns: 1fr; } .workLead { justify-self: start; } }

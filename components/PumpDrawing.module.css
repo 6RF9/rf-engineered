@@ -1,0 +1,59 @@
+.svg {
+  --stroke: currentColor;
+  --fill: var(--bg);
+  --sig: var(--signal);
+  width: 100%; height: auto; overflow: visible;
+  color: var(--fg);
+}
+:global(.light) .svg { --fill: var(--bg); --sig: var(--signal); }
+
+.part {
+  fill: var(--fill);
+  stroke: var(--stroke);
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+  transition: transform 1.5s var(--ease-precise), opacity .4s;
+}
+.part [fill^="url"] { stroke: none; }
+.svg.system .part { opacity: .45; }
+
+.hot { --stroke: var(--sig); color: var(--sig); }
+.hot rect, .hot path, .hot circle, .hot line { stroke-width: 1.9; }
+
+.thin { stroke: currentColor; stroke-width: .7; fill: none; opacity: .6; }
+.hidden { fill: none; stroke-dasharray: 5 4; stroke-width: .9; opacity: .7; }
+.outline { fill: none; }
+
+.rotorOuter { fill: none; stroke: var(--stroke); stroke-width: 26; stroke-linecap: round; }
+.rotorInner { fill: none; stroke: var(--fill); stroke-width: 23.2; stroke-linecap: round; }
+.rotorCore { fill: none; stroke: var(--stroke); stroke-width: .7; stroke-dasharray: 10 3 2 3; opacity: .6; }
+.offset { transform: rotate(1.4deg) translate(0, 4px); transform-box: fill-box; transform-origin: center; transition: transform .8s var(--ease); }
+
+.base rect { fill: url(#hatch-steel); stroke: currentColor; stroke-width: 1; color: var(--fg); }
+
+.centre { stroke: var(--sig); stroke-width: 1; stroke-dasharray: 26 5 3 5; }
+.tiny { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; fill: currentColor; opacity: .7; }
+
+.dim { stroke: currentColor; stroke-width: .8; opacity: 0; transition: opacity .8s .9s; }
+.dim text { stroke: none; }
+.dimOn { opacity: .75; }
+
+.balloons g { opacity: 0; transition: opacity .7s var(--ease); }
+.balloonsOn g { opacity: 1; }
+.balloons line { stroke: currentColor; stroke-width: .8; }
+.balloons circle { fill: var(--fill); stroke: currentColor; stroke-width: 1; }
+.balloons .dot { fill: currentColor; }
+.bn { font-family: var(--font-mono); font-size: 11px; fill: currentColor; }
+.bl { font-family: var(--font-mono); font-size: 12px; letter-spacing: .03em; text-transform: uppercase; fill: currentColor; }
+
+.deg { fill: none; stroke: var(--sig); stroke-width: 1.6; }
+.degFill { fill: var(--sig); stroke: none; }
+.drip path { fill: var(--sig); stroke: none; animation: drip 1.4s var(--ease) infinite; }
+@keyframes drip { 0% { transform: translateY(-6px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(18px); opacity: 0; } }
+.shimmer path { animation: shimmer 1.8s ease-in-out infinite alternate; }
+@keyframes shimmer { from { opacity: .35; transform: translateY(2px); } to { opacity: 1; transform: translateY(-3px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .part { transition: none; }
+  .drip path, .shimmer path { animation: none; opacity: 1; }
+}
