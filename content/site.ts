@@ -8,7 +8,7 @@ export const site = {
   brand: "RF / ENGINEERED",
   philosophy: "Precision is a mindset. Reliability is the outcome.",
   // REVIEW: replace with the production domain once it is registered.
-  url: "https://rf-engineered.example",
+  url: "https://rrf-mechanicalengineered.vercel.app",
   email: "raynier5151@gmail.com",
   linkedin: "https://www.linkedin.com/in/rohit-fernando-mechanical",
   linkedinLabel: "linkedin.com/in/rohit-fernando-mechanical",
