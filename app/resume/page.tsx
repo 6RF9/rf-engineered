@@ -3,7 +3,6 @@ import Link from "next/link";
 import { site } from "@/content/site";
 import { education, experience, software, standards, tickets, skills } from "@/content/profile";
 import { resumeSummary, resumeProjects, resumeAlso } from "@/content/resume";
-import { PrintButton } from "@/components/ProfileTools";
 import { Monogram } from "@/components/Monogram";
 import s from "./resume.module.css";
 
@@ -18,10 +17,7 @@ export default function Resume() {
       <div className="frame no-print"><div className={`glass ${s.bar}`}>
         <p className="label" style={{ margin: 0 }}><b>Sheet 04</b> — Master résumé</p>
         <div className={s.actions}>
-          <a className="btn" href={site.resumeHref} download={site.resumeFileName}>Designed PDF <span className="arrow" aria-hidden>↓</span></a>
-          <a className="btn btn--ghost" href="/Raynier%20Fernando%20Resume%20-%20ATS.pdf" download="Raynier Fernando Resume - ATS.pdf">ATS PDF <span className="arrow" aria-hidden>↓</span></a>
-          <a className="btn btn--ghost" href="/Raynier%20Fernando%20Resume%20-%20ATS.docx" download="Raynier Fernando Resume - ATS.docx">ATS Word <span className="arrow" aria-hidden>↓</span></a>
-          <PrintButton />
+          <a className="btn" href={site.resumeHref} download={site.resumeFileName}>Résumé <span className="arrow" aria-hidden>↓</span></a>
         </div>
       </div></div>
 
