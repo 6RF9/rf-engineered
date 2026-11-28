@@ -8,7 +8,7 @@ export const resumeSummary =
 export const resumeProjects: { title: string; meta: string; slug?: string; points: string[] }[] = [
   {
     title: "Risk assessment of API-compliant progressive cavity pumps (FMECA–SWOT)",
-    meta: "ENN594-2 capstone · Individual · High Distinction (89) · 2026",
+    meta: "ENN594-2 capstone · High Distinction (89) · 2026",
     slug: "progressive-cavity-pump-risk-assessment",
     points: [
       "Built an eight-stage FMECA–SWOT framework under ISO 31000 for API 676/682 PC pumps from the manufacturer's perspective (PCM Moineau A reference case); scored ten failure modes on a calibrated S/O/D rubric.",
@@ -18,7 +18,7 @@ export const resumeProjects: { title: string; meta: string; slug?: string; point
   },
   {
     title: "Welded connection design audit: hand calculations and ANSYS FEA",
-    meta: "EGB316 · Individual · 2025",
+    meta: "EGB316 · 2025",
     slug: "welded-connection-fatigue-audit",
     points: [
       "Audited a two-sided 5 mm fillet weld (ASTM A36) on a commercial pull-up machine for 70–130 kg users under static, off-centre and fatigue loading; SOLIDWORKS model, ANSYS Workbench with 1 mm mesh convergence.",
@@ -27,7 +27,7 @@ export const resumeProjects: { title: string; meta: string; slug?: string; point
   },
   {
     title: "Concept design and HAZOP of a green-hydrogen ammonia plant",
-    meta: "ENN532 · Individual · Unit HD (87) · 2026",
+    meta: "ENN532 · Unit HD (87) · 2026",
     slug: "green-ammonia-hazop",
     points: [
       "Drew the P&ID to BS EN ISO 10628 for a low-pressure plant (500 L reactor at ~200 kPag, 10,000 L refrigerated NH₃ tank) and ran a HAZOP over six nodes; built 14 findings into the final P&ID (ESD isolation, PSV and rupture-disc relief, gas detection, scrubber venting).",
@@ -35,7 +35,7 @@ export const resumeProjects: { title: string; meta: string; slug?: string; point
   },
   {
     title: "DMAIC quality improvement on an automated machining line",
-    meta: "ENN515 · Team of four · Simulated data",
+    meta: "ENN515 · Simulated case data",
     slug: "lean-six-sigma-dmaic",
     points: [
       "Wrote the problem definition, executive summary and discussion, and integrated the final report. Pilot: defect rate 13.2% to 10.3%, downtime 14.7 to 11.35 h/week, FPY 86.8% to 89.7%, Cpk 0.57 to 0.98.",
@@ -43,7 +43,7 @@ export const resumeProjects: { title: string; meta: string; slug?: string; point
   },
   {
     title: "HVAC design for a single-storey Brisbane office",
-    meta: "EGB423 · Team project · 2025",
+    meta: "EGB423 · 2025",
     slug: "hvac-system-design",
     points: [
       "Five-zone design: General Office summer load 17.44 kW, ventilation to AS 1668.2, hybrid rooftop packaged unit plus inverter splits, ducts sized for 4–6 m/s.",
@@ -52,4 +52,4 @@ export const resumeProjects: { title: string; meta: string; slug?: string; point
 ];
 
 export const resumeAlso =
-  "SERF solar farm feasibility and impact assessment (ENN544, individual) · Cold-chain logistics and JV market-entry plan (AMN430, individual) · Solar PV inverter asset management (individual) · Pickanjinnie air-quality assessment (ENN532, team) · Cross River Rail project team management (PMN504, team, Distinction) · Solar-powered rocker rover (undergraduate team).";
+  "SERF solar farm feasibility and impact assessment (ENN544) · Cold-chain logistics and JV market-entry plan (AMN430) · Solar PV inverter asset management · Pickanjinnie air-quality assessment (ENN532) · Cross River Rail project team management (PMN504, Distinction) · Solar-powered rocker rover (undergraduate).";
